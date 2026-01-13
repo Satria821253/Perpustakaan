@@ -1,0 +1,260 @@
+/* Reset CSS */
+body, h1, p, table, th, td, input, button {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* Body Styling */
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  /* Container Styling */
+  .container {
+    z-index: 1;
+    margin-top: 170px;
+    width: 90%;
+    max-width: 1020px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Heading */
+  .container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #555;
+  }
+
+  .container h3{
+    padding-bottom: 10px;
+  }
+    /* Container Styling */
+  .containerc {
+    margin-top: 60px;
+    width: 90%;
+    max-width: 1020px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Heading */
+  .containerc h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #555;
+  }
+
+  .containerc h3{
+    padding-bottom: 10px;
+  }
+  /* Navigation Styling */
+.nav {
+    margin-bottom: 20px;
+    border-top: 1px solid #ebebeb;
+    border-bottom: 1px solid #ebebeb;
+    /* border-radius: 5px; */
+    padding: 0px 10px;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Spacing between menu items */
+}
+
+.nav ul li {
+    display: inline;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    padding: 8px 50px;
+    border-radius: 5px;
+    background-color: #34495e;
+    transition: background-color 0.2s;
+}
+
+.nav ul li a:hover {
+    background-color: blue;
+    color: #fff;
+}
+
+/* Subheading Styling */
+h3 {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #555;
+}
+
+  /* Form Styling */
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+  }
+
+  label {
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+
+  input, select{
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+
+
+  .tombol {
+    position: relative;
+    background-color: #34495e;
+    color: #fff;
+    padding: 6px 6px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration:none;
+  }
+
+  .tombol:hover {
+    background-color: blue;
+  }
+
+  /* Table Styling */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+
+  thead {
+    background-color: #34495e;
+    color: #fff;
+  }
+
+  th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+
+  tbody tr:hover {
+    background-color: #f1f1f1;
+  }
+
+  .footer{
+    margin-top:10px;
+    border-top: 1px solid #ebebeb;
+    padding: 10px;
+    text-align:center;
+    font-size:75%;
+    font-style: italic;
+  }
+
+  .footer{
+    margin-top:10px;
+    border-top: 1px solid #ebebeb;
+    padding: 10px;
+    text-align:center;
+    font-size:75%;
+    font-style: italic;
+  }
+.vidio{
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+}
+.vidio video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#bgMusic {
+  display: none;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.atur{
+    position: absolute;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -350px;
+}
+
+.datetime{
+    color: #fff;
+    font-family: "Segoe UI", sans-serif;
+    width: 340px;
+    padding: 15px 10px;
+    transition: 0.5s;
+    border: 2px solid #2E94E3;
+    border-radius: 5px;
+    transition-property: background, box-shadow;
+}
+
+.datetime:hover{
+    background: #2E94E3;
+    box-shadow: 0 0 30px #2E94E3;
+}
+
+.date{
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: 3px;
+}
+.time{
+    font-size: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.time span:not(:last-child){
+    position: relative;
+    margin: 0 6px;
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: 3px;
+}
+.time span:last-child{
+    background-color: #2E94E3;
+    font-size: 25px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-top: 10px;
+    padding: 0 5px;
+    border-radius: 3px;
+}
+
